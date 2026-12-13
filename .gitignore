@@ -1,0 +1,8 @@
+output/
+.ats_cache.json
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+~$*
